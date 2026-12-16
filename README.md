@@ -15,7 +15,8 @@ toute seule.
 2. Dans le dossier qui s'ouvre, double-clique sur `Installer Bobine`. Windows affiche un avertissement, parce qu'il ne
    connaît pas Bobine : clique sur « Exécuter ». Si c'est la fenêtre bleue « Windows a protégé votre ordinateur », clique
    sur « Informations complémentaires », puis « Exécuter quand même ».
-3. Laisse-toi guider.
+3. Windows demande si tu autorises l'application à modifier ton appareil : clique sur « Oui ».
+4. Laisse-toi guider.
 
 Le « Guide de démarrage » est à côté d'`Installer Bobine`, en PDF : il dit aussi quoi faire si Windows dit que le
 « Contrôle intelligent des applications » a bloqué un fichier.
@@ -34,5 +35,5 @@ clés ni tes mots de passe.
 ---
 
 Ce dépôt ne contient que les versions à télécharger. Bobine ne propose aucun site. En France, télécharger ou partager un
-film, une série ou un animé sans l'accord de ceux qui en ont les droits est interdit : chacun reste responsable de ce qu'il
-télécharge (le guide « Ce qui est légal », dans le kit).
+film, une série ou un animé sans l'accord des personnes qui en ont les droits est interdit : chaque personne reste
+responsable de ses téléchargements (le guide « Ce qui est légal », dans le kit).
